@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "themes": [
+    {
+      "id": "sonarium-blood",
+      "name": "Sonarium Blood",
+      "description": "Wine-dark crimson everywhere. Deep oxblood surfaces with a hot rose accent bleeding through.",
+      "author": "sonarium",
+      "tags": [
+        "sonarium",
+        "dark",
+        "crimson",
+        "blood",
+        "rose"
+      ],
+      "palette": [
+        "#140a0d",
+        "#1e1014",
+        "#e0245e",
+        "#f3e4e9"
+      ],
+      "path": "v2/themes/sonarium-blood.json"
+    },
+    {
+      "id": "sonarium-dawn",
+      "name": "Sonarium Dawn",
+      "description": "Powder-pink light theme in the app's neo-brutalist spirit. White cards, black borders, punchy rose accent.",
+      "author": "sonarium",
+      "tags": [
+        "sonarium",
+        "light",
+        "pink",
+        "neobrutalism",
+        "daytime"
+      ],
+      "palette": [
+        "#f2d7dd",
+        "#ffffff",
+        "#d6336c",
+        "#170a0e"
+      ],
+      "path": "v2/themes/sonarium-dawn.json"
+    },
+    {
+      "id": "sonarium-void",
+      "name": "Sonarium Void",
+      "description": "Near-black deep space with a crimson core and a cyan signal glow. The signature sonarium dark look.",
+      "author": "sonarium",
+      "tags": [
+        "sonarium",
+        "dark",
+        "void",
+        "crimson",
+        "cyan",
+        "space"
+      ],
+      "palette": [
+        "#0a0e18",
+        "#131c2e",
+        "#c0122f",
+        "#7de3ff"
+      ],
+      "path": "v2/themes/sonarium-void.json"
+    }
+  ]
+}
