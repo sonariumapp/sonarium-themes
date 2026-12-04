@@ -372,6 +372,23 @@
       "path": "v2/themes/onedarkblue.json"
     },
     {
+      "id": "paper-lantern",
+      "name": "Paper Lantern",
+      "description": "A warm paper-and-ink community example with a dark lantern palette.",
+      "author": "sonarium",
+      "tags": [
+        "community",
+        "example"
+      ],
+      "palette": [
+        "#f2d7dd",
+        "#ffffff",
+        "#d6336c",
+        "#170a0e"
+      ],
+      "path": "v2/themes/paper-lantern.json"
+    },
+    {
       "id": "pixel",
       "name": "Pixel",
       "description": "A grayscale theme with pixel art fonts. Requires 'Able 5' and 'Pixel Digivolve Italic' fonts installed on the system.",
