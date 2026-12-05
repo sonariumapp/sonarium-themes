@@ -57,7 +57,7 @@ the filter between the upstream mirror and the app.
 ## community themes
 
 community submissions live in
-[sonarium-community-themes](https://github.com/sonariumapp/sonarium-community-themes).
+[sonarium-community-themes](https://git.cafe/sonariumapp/sonarium-community-themes).
 after review, a maintainer imports an accepted theme here:
 
 ```sh
